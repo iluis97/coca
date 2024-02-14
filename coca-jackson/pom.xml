@@ -16,22 +16,18 @@
     <packaging>jar</packaging>
 
     <dependencies>
+        <!--jackson-databind 内部依赖 jackson-core 和 jackson-annotations-->
+        <!--Jackson 的通用数据绑定功能：用于Java对象和JSON数据之间的相互转换-->
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
             <artifactId>jackson-databind</artifactId>
         </dependency>
-        <dependency>
-            <groupId>com.fasterxml.jackson.core</groupId>
-            <artifactId>jackson-core</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>com.fasterxml.jackson.core</groupId>
-            <artifactId>jackson-annotations</artifactId>
-        </dependency>
+        <!--支持JDK8的日期序列化-->
         <dependency>
             <groupId>com.fasterxml.jackson.datatype</groupId>
             <artifactId>jackson-datatype-jsr310</artifactId>
         </dependency>
+        <!--它提供了对Java8新类型的一些支持-->
         <dependency>
             <groupId>com.fasterxml.jackson.datatype</groupId>
             <artifactId>jackson-datatype-jdk8</artifactId>
