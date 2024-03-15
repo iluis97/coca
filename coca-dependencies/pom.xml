@@ -26,8 +26,6 @@
         <spring.cloud.version>Hoxton.SR12</spring.cloud.version>
         <spring.cloud.alibaba.version>2.2.10-RC1</spring.cloud.alibaba.version>
 
-        <coca-child-module.version>2.3.0</coca-child-module.version>
-
         <!-- db -->
         <mybatis.version>3.5.5</mybatis.version>
         <mybatis-starter.version>2.1.3</mybatis-starter.version>

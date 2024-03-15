@@ -6,9 +6,9 @@
 
     <parent>
         <groupId>cn.luis.coca</groupId>
-        <artifactId>coca-bom</artifactId>
+        <artifactId>coca-dependencies</artifactId>
         <version>2.3.0</version>
-        <relativePath>coca-bom</relativePath>
+        <relativePath>coca-dependencies</relativePath>
     </parent>
 
     <artifactId>coca</artifactId>
@@ -61,5 +61,17 @@
             <optional>true</optional>
         </dependency>
     </dependencies>
+
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>cn.luis.coca</groupId>
+                <artifactId>coca-bom</artifactId>
+                <version>2.3.0</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
 
 </project>

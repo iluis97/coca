@@ -4,14 +4,10 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <parent>
-        <groupId>cn.luis.coca</groupId>
-        <artifactId>coca-dependencies</artifactId>
-        <version>2.3.0</version>
-        <relativePath>../coca-dependencies</relativePath>
-    </parent>
-
+    <groupId>cn.luis.coca</groupId>
     <artifactId>coca-bom</artifactId>
+    <version>2.3.0</version>
+
     <packaging>pom</packaging>
 
     <description>BOM For Coca Artifacts</description>
@@ -29,32 +25,32 @@
             <dependency>
                 <groupId>cn.luis.coca</groupId>
                 <artifactId>coca-base</artifactId>
-                <version>${project.version}</version>
+                <version>2.3.0</version>
             </dependency>
             <dependency>
                 <groupId>cn.luis.coca</groupId>
                 <artifactId>coca-log</artifactId>
-                <version>${project.version}</version>
+                <version>2.3.0</version>
             </dependency>
             <dependency>
                 <groupId>cn.luis.coca</groupId>
                 <artifactId>coca-jackson</artifactId>
-                <version>${project.version}</version>
+                <version>2.3.0</version>
             </dependency>
             <dependency>
                 <groupId>cn.luis.coca</groupId>
                 <artifactId>coca-dto</artifactId>
-                <version>${project.version}</version>
+                <version>2.3.0</version>
             </dependency>
             <dependency>
                 <groupId>cn.luis.coca</groupId>
                 <artifactId>coca-exception</artifactId>
-                <version>${project.version}</version>
+                <version>2.3.0</version>
             </dependency>
             <dependency>
                 <groupId>cn.luis.coca</groupId>
                 <artifactId>coca-util</artifactId>
-                <version>${project.version}</version>
+                <version>2.3.0</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
