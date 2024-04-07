@@ -94,7 +94,7 @@ public final class LocalDateTimeUtils {
         return time.plus(number, field);
     }
 
-    public static LocalDateTime minu(LocalDateTime time, long number, TemporalUnit field) {
+    public static LocalDateTime minus(LocalDateTime time, long number, TemporalUnit field) {
         return time.minus(number, field);
     }
 

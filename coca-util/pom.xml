@@ -32,6 +32,10 @@
             <groupId>commons-io</groupId>
             <artifactId>commons-io</artifactId>
         </dependency>
+        <dependency>
+            <groupId>cn.luis.coca</groupId>
+            <artifactId>coca-log</artifactId>
+        </dependency>
     </dependencies>
 
 </project>
