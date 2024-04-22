@@ -29,6 +29,10 @@
 
         <module>coca-exception</module>
         <module>coca-util</module>
+
+        <module>coca-dependencies/coca-dep-2.3.x</module>
+        <module>coca-dependencies/coca-dep-2.6.x</module>
+
     </modules>
 
     <properties>
