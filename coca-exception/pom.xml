@@ -7,11 +7,10 @@
     <parent>
         <artifactId>coca</artifactId>
         <groupId>cn.luis.coca</groupId>
-        <version>1.0.0</version>
+        <version>2.6.0</version>
     </parent>
 
     <artifactId>coca-exception</artifactId>
-    <version>2.6.0</version>
 
     <packaging>jar</packaging>
 
