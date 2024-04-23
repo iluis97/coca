@@ -34,6 +34,8 @@
         <mybatis-plus.version>3.4.2</mybatis-plus.version>
 
         <!-- cache -->
+        <!--redisson-spring-data与Spring Boot version的版本对应关系-->
+        <!--https://github.com/redisson/redisson/blob/master/redisson-spring-boot-starter/README.md-->
         <redisson-starter.version>3.14.1</redisson-starter.version>
 
         <!--DTO转换-->

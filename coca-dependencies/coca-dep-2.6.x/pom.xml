@@ -34,7 +34,9 @@
         <mybatis-plus.version>3.5.3.2</mybatis-plus.version>
 
         <!-- cache -->
-        <redisson-starter.version>3.17.1</redisson-starter.version>
+        <!--redisson-spring-data与Spring Boot version的版本对应关系-->
+        <!--https://github.com/redisson/redisson/blob/master/redisson-spring-boot-starter/README.md-->
+        <redisson-starter.version>3.16.8</redisson-starter.version>
 
         <!--DTO转换-->
         <mapstruct.version>1.5.5.Final</mapstruct.version>
