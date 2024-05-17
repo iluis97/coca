@@ -1,6 +1,6 @@
 package cn.luis.coca.exception;
 
-import cn.luis.coca.base.enums.code.ResponseCodeDescEnumAble;
+import cn.luis.coca.base.enums.code.ResponseCodeDescIEnum;
 
 /**
  * 业务异常
@@ -13,17 +13,17 @@ public class BizException extends BaseException {
 
     private static final long serialVersionUID = 7456374730637231141L;
 
-    private static final ResponseCodeDescEnumAble BIZ_ERROR = ErrorMessage.errorOfMessage("业务异常!");
+    private static final ResponseCodeDescIEnum BIZ_ERROR = ErrorMessage.errorOfMessage("业务异常!");
 
     protected BizException(RuntimeException ex) {
         super(BIZ_ERROR, ex);
     }
 
-    protected BizException(ResponseCodeDescEnumAble responseCodeDesc) {
+    protected BizException(ResponseCodeDescIEnum responseCodeDesc) {
         super(responseCodeDesc);
     }
 
-    protected BizException(ResponseCodeDescEnumAble responseCodeDesc, RuntimeException ex) {
+    protected BizException(ResponseCodeDescIEnum responseCodeDesc, RuntimeException ex) {
         super(responseCodeDesc, ex);
     }
 }

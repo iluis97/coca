@@ -1,6 +1,6 @@
 package cn.luis.coca.exception;
 
-import cn.luis.coca.base.enums.code.ResponseCodeDescEnumAble;
+import cn.luis.coca.base.enums.code.ResponseCodeDescIEnum;
 import lombok.Getter;
 
 /**
@@ -9,7 +9,7 @@ import lombok.Getter;
  * @author luis
  */
 @Getter
-public final class ErrorMessage implements ResponseCodeDescEnumAble {
+public final class ErrorMessage implements ResponseCodeDescIEnum {
 
     private String code;
     private String desc;

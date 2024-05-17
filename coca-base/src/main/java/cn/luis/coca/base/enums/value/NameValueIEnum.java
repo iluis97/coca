@@ -7,7 +7,7 @@ package cn.luis.coca.base.enums.value;
  * @since 1.0
  * created 2022/2/28 10:14
  */
-public interface NameValueEnumAble<V> extends ValueEnumAble<V> {
+public interface NameValueIEnum<V> extends ValueIEnum<V> {
 
     /**
      * 获取枚举名称

@@ -7,7 +7,7 @@ package cn.luis.coca.base.enums.code;
  * @since 1.0
  * 2022/10/6 21:55
  */
-public interface ResponseCodeDescEnumAble extends CodeDescEnumAble {
+public interface ResponseCodeDescIEnum extends CodeDescIEnum {
     String OK = "200";
     String FAIL = "5000";
     String MESSAGE_OK = "操作成功";
@@ -17,8 +17,8 @@ public interface ResponseCodeDescEnumAble extends CodeDescEnumAble {
     String MESSAGE_FAIL = "系统执行出错";
 
 
-    static ResponseCodeDescEnumAble respOk() {
-        return new ResponseCodeDescEnumAble() {
+    static ResponseCodeDescIEnum respOk() {
+        return new ResponseCodeDescIEnum() {
             @Override
             public String getCode() {
                 return OK;
@@ -31,8 +31,8 @@ public interface ResponseCodeDescEnumAble extends CodeDescEnumAble {
         };
     }
 
-    static ResponseCodeDescEnumAble respFail() {
-        return new ResponseCodeDescEnumAble() {
+    static ResponseCodeDescIEnum respFail() {
+        return new ResponseCodeDescIEnum() {
             @Override
             public String getCode() {
                 return FAIL;

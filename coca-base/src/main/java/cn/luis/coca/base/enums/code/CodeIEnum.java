@@ -7,7 +7,7 @@ package cn.luis.coca.base.enums.code;
  * @since 1.0
  * 2022/10/6 22:04
  */
-public interface CodeEnumAble {
+public interface CodeIEnum {
 
     /**
      * 获取枚举code

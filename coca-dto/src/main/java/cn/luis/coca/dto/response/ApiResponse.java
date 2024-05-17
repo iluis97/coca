@@ -1,6 +1,6 @@
 package cn.luis.coca.dto.response;
 
-import cn.luis.coca.base.enums.code.ResponseCodeDescEnumAble;
+import cn.luis.coca.base.enums.code.ResponseCodeDescIEnum;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.ToString;
@@ -45,30 +45,7 @@ public class ApiResponse<T> implements Serializable {
      */
     private final T data;
 
-    @Getter
-    @AllArgsConstructor
-    private enum MessageTypeEnum {
-        /**
-         * 绿色
-         */
-        SUCCESS("success"),
-        /**
-         * 黄色
-         */
-        WARN("warn"),
-        /**
-         * 灰色
-         */
-        MESSAGE("message"),
-        /**
-         * 红色
-         */
-        ERROR("error");
-
-        private final String type;
-    }
-
-    private ApiResponse(boolean success, MessageTypeEnum messageTypeEnum, ResponseCodeDescEnumAble responseCodeDesc, T data) {
+    private ApiResponse(boolean success, MessageTypeEnum messageTypeEnum, ResponseCodeDescIEnum responseCodeDesc, T data) {
         this.success = success;
         this.messageType = messageTypeEnum.getType();
         this.code = responseCodeDesc.getCode();
@@ -85,35 +62,58 @@ public class ApiResponse<T> implements Serializable {
     }
 
     public static <T> ApiResponse<T> success() {
-        return new ApiResponse<>(true, MessageTypeEnum.SUCCESS, ResponseCodeDescEnumAble.respOk(), null);
+        return new ApiResponse<>(true, MessageTypeEnum.SUCCESS, ResponseCodeDescIEnum.respOk(), null);
     }
 
     public static <T> ApiResponse<T> success(T data) {
-        return new ApiResponse<>(true, MessageTypeEnum.SUCCESS, ResponseCodeDescEnumAble.respOk(), data);
+        return new ApiResponse<>(true, MessageTypeEnum.SUCCESS, ResponseCodeDescIEnum.respOk(), data);
     }
 
     public static <T> ApiResponse<T> success(T data, String message) {
-        return new ApiResponse<>(true, MessageTypeEnum.SUCCESS, ResponseCodeDescEnumAble.OK, message, data);
+        return new ApiResponse<>(true, MessageTypeEnum.SUCCESS, ResponseCodeDescIEnum.OK, message, data);
     }
 
     public static <T> ApiResponse<T> successMessage(String message) {
-        return new ApiResponse<>(true, MessageTypeEnum.SUCCESS, ResponseCodeDescEnumAble.OK, message, null);
+        return new ApiResponse<>(true, MessageTypeEnum.SUCCESS, ResponseCodeDescIEnum.OK, message, null);
     }
 
     public static <T> ApiResponse<T> warn(T data, String errorMessage) {
-        return new ApiResponse<>(true, MessageTypeEnum.WARN, ResponseCodeDescEnumAble.OK, errorMessage, data);
+        return new ApiResponse<>(true, MessageTypeEnum.WARN, ResponseCodeDescIEnum.OK, errorMessage, data);
     }
 
     public static <T> ApiResponse<T> warn(String errorMessage) {
-        return new ApiResponse<>(true, MessageTypeEnum.WARN, ResponseCodeDescEnumAble.OK, errorMessage, null);
+        return new ApiResponse<>(true, MessageTypeEnum.WARN, ResponseCodeDescIEnum.OK, errorMessage, null);
     }
 
     public static ApiResponse<Void> errorMessage(String errorMessage) {
-        return new ApiResponse<>(false, MessageTypeEnum.ERROR, ResponseCodeDescEnumAble.FAIL, errorMessage, null);
+        return new ApiResponse<>(false, MessageTypeEnum.ERROR, ResponseCodeDescIEnum.FAIL, errorMessage, null);
     }
 
-    public static ApiResponse<Void> errorMessage(ResponseCodeDescEnumAble responseCodeDesc) {
+    public static ApiResponse<Void> errorMessage(ResponseCodeDescIEnum responseCodeDesc) {
         return new ApiResponse<>(false, MessageTypeEnum.ERROR, responseCodeDesc, null);
+    }
+
+    @Getter
+    @AllArgsConstructor
+    private enum MessageTypeEnum {
+        /**
+         * 绿色
+         */
+        SUCCESS("success"),
+        /**
+         * 黄色
+         */
+        WARN("warn"),
+        /**
+         * 灰色
+         */
+        INFO("info"),
+        /**
+         * 红色
+         */
+        ERROR("error");
+
+        private final String type;
     }
 
 }

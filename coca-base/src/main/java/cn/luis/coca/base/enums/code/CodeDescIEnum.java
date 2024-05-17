@@ -7,7 +7,7 @@ package cn.luis.coca.base.enums.code;
  * @since 1.0
  * 2022/10/6 21:55
  */
-public interface CodeDescEnumAble extends CodeEnumAble {
+public interface CodeDescIEnum extends CodeIEnum {
 
     /**
      * 获取枚举描述

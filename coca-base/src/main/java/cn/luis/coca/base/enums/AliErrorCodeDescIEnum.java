@@ -1,6 +1,6 @@
 package cn.luis.coca.base.enums;
 
-import cn.luis.coca.base.enums.code.ResponseCodeDescEnumAble;
+import cn.luis.coca.base.enums.code.ResponseCodeDescIEnum;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 
@@ -13,12 +13,12 @@ import lombok.Getter;
  */
 @Getter
 @AllArgsConstructor
-public enum AliErrorCodeDescEnum implements ResponseCodeDescEnumAble {
+public enum AliErrorCodeDescIEnum implements ResponseCodeDescIEnum {
 
     /**
      * 成功
      */
-    SUCCESS(ResponseCodeDescEnumAble.OK, ResponseCodeDescEnumAble.MESSAGE_OK),
+    SUCCESS(ResponseCodeDescIEnum.OK, ResponseCodeDescIEnum.MESSAGE_OK),
     /**
      * 一级宏观错误码
      */
