@@ -32,6 +32,7 @@
 
         <module>coca-dependencies/coca-dep-2.3.x</module>
         <module>coca-dependencies/coca-dep-2.6.x</module>
+        <module>coca-dependencies/coca-dep-3.2.x</module>
 
     </modules>
 

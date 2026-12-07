@@ -42,7 +42,8 @@ public final class XmlModelUtils {
             jc = JAXBContext.newInstance(clz);
             Marshaller ms = jc.createMarshaller();
 
-            ms.setListener(MarshallerListener.instance);
+            // TODO 缺东西！
+            // ms.setListener(MarshallerListener.instance);
             //编码格式 (使用 StandardCharsets.UTF_8 会报错)
             ms.setProperty(Marshaller.JAXB_ENCODING, UTF_8);
             // 是否格式化生成的xml串
